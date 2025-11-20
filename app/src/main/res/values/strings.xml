@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Kalinovskaya_02</string>
+    <string name="WorldCinema">WorldCinema</string>
+    <string name="Email">E-mail</string>
+    <string name="EmailHint">you@example.com</string>
+    <string name="Password">Пароль</string>
+    <string name="PasswordHint">Ваш пароль</string>
+    <string name="SingIn">Войти</string>
+    <string name="Obs">Обсуждения</string>
+    <string name="Isbr">Избранное</string>
+    <string name="Lucifer">Lucifer</string>
+    <string name="TheWitcher">The Witcher</string>
+    <string name="LOST">LOST</string>
+    <string name="TheMagicans">The Magicans</string>
+    <string name="Witcher">Witcher</string>
+    <string name="New">Новое</string>
+    <string name="JessicaJones">Jessica Jones</string>
+    <string name="Magicans">Magicans</string>
+</resources>
